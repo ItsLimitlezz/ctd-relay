@@ -70,9 +70,9 @@ CTD Relay is the base of two bigger products. They share Relay's code, so what y
 
 | | What it is | State |
 |---|---|---|
-| **CTD Relay** (this repo) | Multistreaming, one title everywhere, combined chat and the API hub for the other CTD apps. OBS runs on your own computer. | **Available now** (early). Use this one today. |
-| **[Relay Pro](https://github.com/ItsLimitlezz/relay-pro)** | Relay and [CTD Overlay](https://github.com/ItsLimitlezz/ctd-overlay) as one server: one sign-in, one connection for CTD OBS and the phone, and the show's graphics in the same place. Moving over from Relay and Overlay keeps your accounts, keys, overlays and their URLs. | Built, not released yet |
-| **Relay Pro Max** (working name) | Relay Pro with CTD OBS running on the server too. You run OBS from Relay in a browser, so the show doesn't need an OBS computer. | In testing, not released yet |
+| <img src="docs/images/icons/relay.png" alt="CTD Relay icon" width="56" height="56"><br>**CTD Relay** (this repo) | Multistreaming, one title everywhere, combined chat and the API hub for the other CTD apps. OBS runs on your own computer. | **Available now** (early). Use this one today. |
+| <img src="docs/images/icons/relay-pro.png" alt="Relay Pro icon" width="56" height="56"><br>**[Relay Pro](https://github.com/ItsLimitlezz/relay-pro)** | Relay and [CTD Overlay](https://github.com/ItsLimitlezz/ctd-overlay) as one server: one sign-in, one connection for CTD OBS and the phone, and the show's graphics in the same place. Moving over from Relay and Overlay keeps your accounts, keys, overlays and their URLs. | Built, not released yet |
+| <img src="docs/images/icons/relay-pro-max.png" alt="Relay Pro Max icon" width="56" height="56"><br>**Relay Pro Max** (working name) | Relay Pro with CTD OBS running on the server too. You run OBS from Relay in a browser, so the show doesn't need an OBS computer. | In testing, not released yet |
 
 Relay Pro Max works best on a server with a graphics card. Without one, it streams landscape at 720p 30 fps, and Relay makes the vertical by cropping the landscape. A 720p camera is the supported setup on those servers.
 
